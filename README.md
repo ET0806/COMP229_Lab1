@@ -1,0 +1,2 @@
+NPM Install
+NPM start
